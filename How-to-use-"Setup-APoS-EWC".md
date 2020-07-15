@@ -1,3 +1,5 @@
+![](https://www.semfionetworks.com/uploads/2/9/8/3/29831147/configure_a_cisco_ios-xe_ap_for_apos_site_survey.png)
+
 ## Description
 This script can be used to configure an Cisco AP for an APoS site survey.
 This will only work if the AP is running IOS-XE.
