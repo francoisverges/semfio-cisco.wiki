@@ -259,5 +259,6 @@ serial.serialutil.SerialException: [Errno 16] could not open port /dev/tty.AirCo
 Once the script is done, the AP will reboot. Wait for the reboot process to finish. The AP will then be ready for you to use for your APoS site survey.
 
 You can connect it to your favourite PoE battery, wait for it to boot and validate that the AP is broadcasting the survey SSID(s):
+[AP connected to PoE battery](https://www.cleartosend.net/wp-content/uploads/2020/07/20200714_220306-scaled.jpg)
 
-
+Happy Site Survey!
