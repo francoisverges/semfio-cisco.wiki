@@ -226,7 +226,7 @@ Happy Site Survey!
 ** Time to run: 105.88 sec
 ```
 
-Note: if you see the output bellow, just validate your console connection and re-run the script:
+_Note: if you see the output bellow, just validate your console connection and re-run the script:_
 ```
 ** Setting up Cisco C9800 APoS AP
 Traceback (most recent call last):
