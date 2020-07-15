@@ -11,9 +11,6 @@ The set of configurations used to configure the AP can be found here: [config-ap
 
 _Note: this script has only been tested on macOS using an AirConsole._
 
-I know, you could also do the same thing connecting to the Provisioning SSID and doing it from the UI. I just wanted to play around with scripting it :).
-
-
 
 ## Prerequisites
 This script require you to have the following modules installed in your Python environment:
