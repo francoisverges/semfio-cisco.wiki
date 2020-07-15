@@ -3,6 +3,8 @@ This script can be used to configure an Cisco AP for an APoS site survey.
 This will only work if the AP is running IOS-XE.
 This will only work if the AP is running the EWC image with factory configurations.
 
+This script will rely on you to setup a console connection to the AP in order to work properly.
+
 _Note: this script has only been tested on macOS using an AirConsole._
 
 ## Prerequisites
@@ -21,7 +23,7 @@ Before running the script, make sure that you perform the following:
 
 ![Cisco AP Console Connection](https://www.cleartosend.net/wp-content/uploads/2020/07/20200714_205232-scaled.jpg)
 
-## Configurations
+## Script Configurations
 The config.json file is used to configure the following settings:
 * Your console connection details:
      * YYT used by the serial connection (Ex: /dev/tty.AirConsole-68-raw-serial)
