@@ -226,6 +226,30 @@ Happy Site Survey!
 ** Time to run: 105.88 sec
 ```
 
+Note: if you see the output bellow, just validate your console connection and re-run the script:
+```
+** Setting up Cisco C9800 APoS AP
+Traceback (most recent call last):
+  File "/Users/francoisverges/SynologyDrive/Lab/Python/venv/py3.8-cisco/lib/python3.8/site-packages/serial/serialposix.py", line 265, in open
+    self.fd = os.open(self.portstr, os.O_RDWR | os.O_NOCTTY | os.O_NONBLOCK)
+OSError: [Errno 16] Resource busy: '/dev/tty.AirConsole-68-raw-serial'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "setup-APoS-EWC.py", line 187, in <module>
+    main()
+  File "setup-APoS-EWC.py", line 181, in main
+    configure_APoS(configs)
+  File "setup-APoS-EWC.py", line 59, in configure_APoS
+    with serial.Serial(configs['tty'], timeout=1) as ser:
+  File "/Users/francoisverges/SynologyDrive/Lab/Python/venv/py3.8-cisco/lib/python3.8/site-packages/serial/serialutil.py", line 240, in __init__
+    self.open()
+  File "/Users/francoisverges/SynologyDrive/Lab/Python/venv/py3.8-cisco/lib/python3.8/site-packages/serial/serialposix.py", line 268, in open
+    raise SerialException(msg.errno, "could not open port {}: {}".format(self._port, msg))
+serial.serialutil.SerialException: [Errno 16] could not open port /dev/tty.AirConsole-68-raw-serial: [Errno 16] Resource busy: '/dev/tty.AirConsole-68-raw-serial'
+```
+
 Once the script is done, the AP will reboot. Wait for the reboot process to finish. The AP will then be ready for you to use for your APoS site survey.
 
 You can connect it to your favourite PoE battery, wait for it to boot and validate that the AP is broadcasting the survey SSID(s):
