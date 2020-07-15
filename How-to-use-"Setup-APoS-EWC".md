@@ -1,9 +1,7 @@
 ## Description
 This script can be used to configure an Cisco AP for an APoS site survey.
 This will only work if the AP is running IOS-XE.
-
 This will only work if the AP is running the EWC image with factory configurations.
-We cannot guarantee that this script will work if the AP has already been configured. If it is the case, before running this script, please reset the AP to its factory configuration using this command: `wireless ewc-ap factory-reset`
 
 _Note: this script has only been tested on macOS using an AirConsole._
 
@@ -13,6 +11,15 @@ This script require you to have the following modules installed in your Python e
 
 If the module is not installed, run the following command to install it: `pip install pyserial`
 
+We cannot guarantee that this script will work if the AP has already been configured. If it is the case, before running this script, please reset the AP to its factory configuration using this command: `wireless ewc-ap factory-reset`
+
+Before running the script, make sure that you perform the following:
+* Connect the AP to the network (and provide power via PoE)
+* Wait for the AP to go through its initial booting sequence (this initial boot sequence lasts about 5mins, you should see a solid green LED when it is completed).
+* Connect your console cable to the console port of the AP
+* Connect the other end of the console cable to your computer
+
+![Cisco AP Console Connection](https://www.cleartosend.net/wp-content/uploads/2020/07/20200714_205232-scaled.jpg)
 
 ## Configurations
 The config.json file is used to configure the following settings:
