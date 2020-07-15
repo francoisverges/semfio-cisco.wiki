@@ -226,3 +226,8 @@ Happy Site Survey!
 ** Time to run: 105.88 sec
 ```
 
+Once the script is done, the AP will reboot. Wait for the reboot process to finish. The AP will then be ready for you to use for your APoS site survey.
+
+You can connect it to your favourite PoE battery, wait for it to boot and validate that the AP is broadcasting the survey SSID(s):
+
+
