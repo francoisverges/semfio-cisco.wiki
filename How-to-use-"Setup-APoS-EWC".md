@@ -44,6 +44,7 @@ The config.json file is used to configure the following settings:
      * Name of the WLAN profile
      * Name of the SSID
      * PSK
+     * Frequency band
 * Settings related to the AP we are using:
      * MAC address (can be found at the back of the AP. Make sure to use the "XXXXXXXXXXXX" format)
      * FRA AP (Dual-5GHz compatible AP)
@@ -78,12 +79,14 @@ Here is an example:
     {
       "name": "Survey-5",
       "ssid": "Cisco Survey-5",
-      "psk": "SemFio123"
+      "psk": "SemFio123",
+      "band": "5"
     },
     {
       "name": "Survey-24",
       "ssid": "Cisco Survey-2.4",
-      "psk": "SemFio123"
+      "psk": "SemFio123",
+      "band": "2.4"
     }
   ],
   "ap": {
