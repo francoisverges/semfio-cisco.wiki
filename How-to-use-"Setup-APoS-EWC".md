@@ -14,10 +14,10 @@ If the module is not installed, run the following command to install it: `pip in
 We cannot guarantee that this script will work if the AP has already been configured. If it is the case, before running this script, please reset the AP to its factory configuration using this command: `wireless ewc-ap factory-reset`
 
 Before running the script, make sure that you perform the following:
-* Connect the AP to the network (and provide power via PoE)
-* Wait for the AP to go through its initial booting sequence (this initial boot sequence lasts about 5mins, you should see a solid green LED when it is completed).
-* Connect your console cable to the console port of the AP
-* Connect the other end of the console cable to your computer
+1. Connect the AP to the network (and provide power via PoE)
+2. Wait for the AP to go through its initial booting sequence (this initial boot sequence lasts about 5mins, you should see a solid green LED when it is completed).
+3. Connect your console cable to the console port of the AP
+4. Connect the other end of the console cable to your computer
 
 ![Cisco AP Console Connection](https://www.cleartosend.net/wp-content/uploads/2020/07/20200714_205232-scaled.jpg)
 
