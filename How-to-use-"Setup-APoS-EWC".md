@@ -1,4 +1,11 @@
-Note: this script has only been tested on macOS using an AirConsole.
+## Description
+This script can be used to configure an Cisco AP for an APoS site survey.
+This will only work if the AP is running IOS-XE.
+
+This will only work if the AP is running the EWC image with factory configurations.
+We cannot guarantee that this script will work if the AP has already been configured. If it is the case, before running this script, please reset the AP to its factory configuration using this command: `wireless ewc-ap factory-reset`
+
+_Note: this script has only been tested on macOS using an AirConsole._
 
 ## Prerequisites
 This script require you to have the following modules installed in your Python environment:
