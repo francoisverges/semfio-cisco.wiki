@@ -11,6 +11,10 @@ The set of configurations used to configure the AP can be found here: [config-ap
 
 _Note: this script has only been tested on macOS using an AirConsole._
 
+I know, you could also do the same thing connecting to the Provisioning SSID and doing it from the UI. I just wanted to play around with scripting it :).
+
+
+
 ## Prerequisites
 This script require you to have the following modules installed in your Python environment:
 * pyserial
@@ -26,6 +30,8 @@ Before running the script, make sure that you perform the following:
 4. Connect the other end of the console cable to your computer
 
 ![Cisco AP Console Connection](https://www.cleartosend.net/wp-content/uploads/2020/07/20200714_205232-scaled.jpg)
+
+
 
 ## Script Configurations
 The config.json file is used to configure the following settings:
