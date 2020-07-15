@@ -1,2 +1,91 @@
+Note: this script has only been tested on macOS using an AirConsole.
+
 ## Prerequisites
 This script require you to have the following modules installed in your Python environment:
+* pyserial
+
+If the module is not installed, run the following command to install it: `pip install pyserial`
+
+
+## Configurations
+The config.json file is used to configure the following settings:
+* Your console connection details:
+     * YYT used by the serial connection (Ex: /dev/tty.AirConsole-68-raw-serial)
+* Settings related to the Embedded Wireless Controller:
+     * Name
+     * IP address
+     * Netmask
+     * Username
+     * Password
+* Settings related to the SSIDs you want the AP to broadcast:
+     * Name of the WLAN profile
+     * Name of the SSID
+     * PSK
+* Settings related to the AP we are using:
+     * MAC address (can be found at the back of the AP. Make sure to use the "XXXXXXXXXXXX" format)
+     * FRA AP (Dual-5GHz compatible AP)
+     * Name
+     * IP address
+     * Netmask
+     * Gateway
+* Configurations of the 5GHz radio settings:
+     * Channel
+     * Tx Power (using the Cisco Index value)
+     * Channel Width
+* Configurations of the 2.4GHz radio settings:
+     * Channel
+     * Tx Power (using the Cisco Index value)
+* Configuration of the FRA radio setting:
+     * Channel
+     * Tx Power (using the Cisco Index value)
+     * Channel Width
+
+Here is an example:
+``` json
+{
+  "tty": "/dev/tty.AirConsole-68-raw-serial",
+  "ewc": {
+    "name": "C9800-APoS-Survey",
+    "ip": "192.168.20.100",
+    "netmask": "255.255.255.0",
+    "username": "admin",
+    "password": "SemFioAPoS123!"
+  },
+  "wlans": [
+    {
+      "name": "Survey-5",
+      "ssid": "Cisco Survey-5",
+      "psk": "SemFio123"
+    },
+    {
+      "name": "Survey-24",
+      "ssid": "Cisco Survey-2.4",
+      "psk": "SemFio123"
+    }
+  ],
+  "ap": {
+    "mac": "2CF89B216E1C",
+    "fra_ap": "true",
+    "name": "Survey-AP",
+    "ip": "192.168.20.101",
+    "netmask": "255.255.255.0",
+    "gateway": "192.168.20.1",
+    "band_5": {
+      "channel": "44",
+      "bandwidth": "20",
+      "tx-power": "6"
+    },
+    "band_24": {
+      "channel": "1",
+      "tx-power": "5"
+    },
+    "band_fra": {
+      "channel": "1",
+      "bandwidth": "20",
+      "tx-power": "5"
+    }
+  }
+}
+```
+
+Make sure that you set the proper variables in this config.json file before running the script.
